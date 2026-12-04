@@ -51,7 +51,7 @@
   "enabledPlugins": {
     "codex@openai-codex": true,
     "prose@tacit": true,
-    "superpowers@claude-plugins-official": true,
+    "superpowers@claude-plugins-official": false,
     "typescript-lsp@claude-plugins-official": true,
     "tmux-session-recovery@save-our-sessions": true
   },
