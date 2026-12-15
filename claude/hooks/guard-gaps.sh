@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Small PreToolUse guard for destructive forms CC Safety Net v1.0.6 allows.
+# Small PreToolUse guard for two destructive Bash forms: `git checkout .` and fork bombs.
 
 set -euo pipefail
 

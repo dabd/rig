@@ -55,7 +55,7 @@ flowchart TB
     end
 
     subgraph tools["~/tools (satellites)"]
-        csetup["claude-setup<br/>agent profile base: CLAUDE.md,<br/>guard hooks, safety-net, bootstrap"]
+        csetup["claude-setup<br/>agent profile base: CLAUDE.md,<br/>guard hooks, bootstrap"]
         sos["save-our-sessions<br/>tmux session recovery"]
         tacit["tacit<br/>prose plugin"]
     end

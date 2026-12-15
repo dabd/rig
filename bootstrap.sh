@@ -44,13 +44,6 @@ else
   nix run home-manager/master -- switch --flake "$HOME/rig#default" --impure
 fi
 
-# CC Safety Net, the Bash guard the personal Claude and Codex hooks call.
-# Pinned: hooks/guard-gaps.sh covers the gaps of this exact version.
-# Installed after the switch, with the Node that home-manager provides, because
-# the hooks run it with that same Node and a fresh machine may have no npm yet.
-safety_net="$HOME/.local/share/cc-safety-net/v1.0.6"
-[ -f "$safety_net/node_modules/cc-safety-net/dist/bin/cc-safety-net.js" ] || "$HOME/.nix-profile/bin/npm" install --prefix "$safety_net" --no-save --no-audit --no-fund cc-safety-net@1.0.6
-
 python3 "$repo/bin/install-agent-skills.py" --apply
 /usr/bin/python3 "$repo/bin/agent-runtime.py" install
 /usr/bin/python3 "$repo/bin/agent-runtime.py" check
