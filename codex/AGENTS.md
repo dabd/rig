@@ -50,15 +50,14 @@ or repeat them only for a new change, failure, or unresolved concern.
 
 When attempts repeat without new evidence, change the diagnostic approach and
 retain useful state. Ask when further progress needs unavailable information or
-authority. Do not automatically revert after a fixed number of attempts.
+authority.
 
 When the host supports delegation, use subagents for substantial independent
 work that can save time or improve quality within the authorized task. Give
 each agent a bounded deliverable and ownership, continue useful local work,
 stay available, and verify results. Small tasks need no delegation. Use the
 current host's tools and capabilities; shared skills do not require another
-agent's tool names or configuration. Write legible messages with proper spacing
-between words and numbers.
+agent's tool names or configuration.
 
 When the host supports background or asynchronous tools, continue independent
 work while results are pending. Collect results before making dependent
