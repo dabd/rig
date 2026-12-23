@@ -81,20 +81,12 @@ if needed. Unpushed commits should not exist in only one `.git` directory.
 ## Claude adapter
 
 Use the installed Claude tools and current agent types. Prefer targeted edits
-when they preserve the requested result. Use the installed prose plugin by its
-available name; do not rely on a versioned plugin-cache path.
+when they preserve the requested result.
 
 ## Prose (shared across profiles)
 
-Use the installed **prose** skill for substantial engineering drafts or edits
-where its genre guidance helps: PR descriptions, design documents, incident
-reports, tickets, and email. Typo fixes and short messages (chat replies,
-review comments, and commit messages) use the floor below; load a writing
-skill for those only when requested. The laconic and aggressive compression
-registers are opt-in. If the plugin is unavailable, use the floor and report
-the missing dependency only when it prevents an explicitly requested workflow.
-
-The floor that applies even before the skill loads:
+These rules apply to everything you write for people: replies, PR descriptions,
+design documents, incident reports, tickets, email, and commit messages.
 
 - Default to clear, concise paragraphs, each developing one main idea. Use
   lists or tables when they make parallel information, steps, or comparisons
@@ -131,5 +123,5 @@ The floor that applies even before the skill loads:
   sentences short and break paragraphs often.
 
 Some profiles normalize unicode punctuation in written files with a hook.
-Replies have no linter; hold the floor yourself as you draft. When
+Replies have no linter; apply these rules yourself as you draft. When
 you name a banned term rather than use it, put it in backticks.

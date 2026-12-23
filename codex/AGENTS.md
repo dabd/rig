@@ -86,8 +86,7 @@ verification. Resolve configuration against the active profile, not an assumed
 `~/.codex` directory. Change another agent's configuration only when in scope.
 
 For explicit-only shared skills, preserve both Claude frontmatter and Codex's
-`agents/openai.yaml` invocation policy. Use the installed prose plugin by its
-available name rather than a versioned plugin-cache path.
+`agents/openai.yaml` invocation policy.
 
 Use historical retrieval when an earlier decision, convention, or missing fact
 could change the result. Use the current conversation and supplied memory first;
@@ -108,15 +107,8 @@ or unavailable information, and state the exact remaining blocker.
 
 ## Prose (shared across profiles)
 
-Use the installed **prose** skill for substantial engineering drafts or edits
-where its genre guidance helps: PR descriptions, design documents, incident
-reports, tickets, and email. Typo fixes and short messages (chat replies,
-review comments, and commit messages) use the floor below; load a writing
-skill for those only when requested. The laconic and aggressive compression
-registers are opt-in. If the plugin is unavailable, use the floor and report
-the missing dependency only when it prevents an explicitly requested workflow.
-
-The floor that applies even before the skill loads:
+These rules apply to everything you write for people: replies, PR descriptions,
+design documents, incident reports, tickets, email, and commit messages.
 
 - Default to clear, concise paragraphs, each developing one main idea. Use
   lists or tables when they make parallel information, steps, or comparisons
@@ -153,5 +145,5 @@ The floor that applies even before the skill loads:
   sentences short and break paragraphs often.
 
 Some profiles normalize unicode punctuation in written files with a hook.
-Replies have no linter; hold the floor yourself as you draft. When
+Replies have no linter; apply these rules yourself as you draft. When
 you name a banned term rather than use it, put it in backticks.

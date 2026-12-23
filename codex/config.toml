@@ -13,4 +13,4 @@ source_type = "local"
 source = "@HOME@/tools/tacit"
 
 [plugins."prose@tacit"]
-enabled = true
+enabled = false

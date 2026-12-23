@@ -57,7 +57,7 @@ flowchart TB
     subgraph tools["~/tools (satellites)"]
         csetup["claude-setup<br/>agent profile base: CLAUDE.md,<br/>guard hooks, bootstrap"]
         sos["save-our-sessions<br/>tmux session recovery"]
-        tacit["tacit<br/>prose plugin"]
+        tacit["tacit<br/>prose plugin (disabled)"]
     end
 
     subgraph overlay2["private overlay repo (optional; work machines use rig-work)"]
@@ -142,8 +142,9 @@ globally discovered `~/.agents/skills`. Replaced links/directories and retired
 global entries are moved to `~/.local/state/rig-skill-backups/<timestamp>/`,
 preserving their home-relative paths. Unlisted entries are left alone.
 
-The prose plugin is installed normally in each profile. Do not create aliases
-to a versioned plugin-cache directory. All shared policy remains personal-safe;
+The prose plugin is disabled in every profile. The writing rules in
+`claude-shared/prose-rules.md` apply without it. Do not create aliases to a
+versioned plugin-cache directory. All shared policy remains personal-safe;
 work-specific tools and configuration stay in the private overlay. The overlay
 may reference this repo (bootstrap pins it at `~/rig`), never the reverse.
 

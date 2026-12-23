@@ -6,8 +6,7 @@ verification. Resolve configuration against the active profile, not an assumed
 `~/.codex` directory. Change another agent's configuration only when in scope.
 
 For explicit-only shared skills, preserve both Claude frontmatter and Codex's
-`agents/openai.yaml` invocation policy. Use the installed prose plugin by its
-available name rather than a versioned plugin-cache path.
+`agents/openai.yaml` invocation policy.
 
 Use historical retrieval when an earlier decision, convention, or missing fact
 could change the result. Use the current conversation and supplied memory first;
