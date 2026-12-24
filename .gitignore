@@ -51,3 +51,6 @@ docs/superpowers/
 # Claude Code account-synced skills, written through the out-of-store
 # ~/.claude-personal/skills link. Per-account IDs in the path; never publish.
 claude-shared/skills/synced/
+
+# Discarded copies of account-synced skills, kept by Claude Code. Never publish.
+claude-shared/skills/.trash/
